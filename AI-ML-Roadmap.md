@@ -31,13 +31,14 @@
 * Furthermore, it delves into optimisation techniques, including gradient descent and convex optimisation, empowering to optimise models and algorithms effectively. 
 
 ### Module 4: Artificial Intelligence Terminologies and Data Analysis 
-Differences between Artificial Intelligence, Machine Learning, and Deep Learning 
-Differences between Statistical Approach, Shallow Learning, and Deep Learning 
-Data Types and their Properties
-Attribute Types 
-General Characteristics of Datasets
-Data Measurement Criteria: Precision, Bias, and Accuracy • Data Pre-processing Techniques 
-Distance-based Dissimilarities Between Datasets Learning Outcomes
-Understand and differentiate between key concepts like AI, Machine Learning, and Deep Learning. 
-Gain a strong foundation in data properties, types, and characteristics of datasets.
-Evaluate data quality using metrics like precision, bias, and accuracy, and explore pre-processing techniques for data preparation.
+* Differences between Artificial Intelligence, Machine Learning, and Deep Learning 
+* Differences between Statistical Approach, Shallow Learning, and Deep Learning 
+* Data Types and their Properties
+* Attribute Types 
+* General Characteristics of Datasets
+* Data Measurement Criteria: Precision, Bias, and Accuracy 
+* Data Pre-processing Techniques 
+* Distance-based Dissimilarities Between Datasets Learning Outcomes
+* Understand and differentiate between key concepts like AI, Machine Learning, and Deep Learning. 
+* Gain a strong foundation in data properties, types, and characteristics of datasets.
+* Evaluate data quality using metrics like precision, bias, and accuracy, and explore pre-processing techniques for data preparation.
