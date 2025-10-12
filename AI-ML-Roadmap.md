@@ -98,25 +98,36 @@
 * Training with Unlabelled Data 
 * Use Cases 
 
-* Python Demo in Denoising and Dimensionality Reduction Generative 
-* Modelling Subtopic 1 - Variational Autoencoder (VAE): 
+* Python Demo in Denoising and Dimensionality Reduction 
+
+**Generative Modelling **
+
+Subtopic 1 - Variational Autoencoder (VAE): 
 * Fundamentals of Generative Modelling Architecture of VAE 
 * Estimating Data Distribution 
 * Training Methodology of VAE 
 * Use Cases 
 
-* Python Demo for Image Generation Subtopic 2 - Generative Adversarial Network (GAN) 
+* Python Demo for Image Generation 
+
+Subtopic 2 - Generative Adversarial Network (GAN) 
+
 * Generative Modelling as a Game-theoretic Approach 
 * Architecture Design of GAN 
 * Training Methodology of GAN 
 * Use Cases 
 
-* Python Demo on Image Generation and Style Transfer Subtopic 3 - Diffusion: 
+* Python Demo on Image Generation and Style Transfer 
+
+Subtopic 3 - Diffusion: 
+
 * Generative Modelling Through Denoising 
 * Architecture Design of Diffusion Models 
 * Training of Diffusion Models 
 
-* Python Demo on High-quality Image Generation Attention and Transformer:
+* Python Demo on High-quality Image Generation 
+
+**Attention and Transformer:**
 
 * Attention Mechanism 
 * Advantages of Attention 
