@@ -135,12 +135,18 @@ Subtopic 3 - Diffusion:
 * Training of Transformer 
 
 * Python Demo on Language Translation Using Transformer
-* Programme Curriculum Special Topics Transfer Learning 
+
+**Special Topics** 
+**Transfer Learning **
+
 * Leverage Knowledge from One Task to Improve Performance on Another Task 
 * Pre-training on Large Datasets 
 * Fine-tuning DL Models on Small Dataset 
 * Use Cases 
-* Python Demo on Transfer Learning in Computer Vision Knowledge Distillation 
+* Python Demo on Transfer Learning in Computer Vision 
+
+**Knowledge Distillation **
+
 * Optimisation of DL Models 
 * Transfer Knowledge from a Complex Teacher Model to a Simpler Student Model 
 * Training Methodology for Distillation 
