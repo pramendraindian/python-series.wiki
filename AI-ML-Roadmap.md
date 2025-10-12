@@ -168,7 +168,11 @@ Subtopic 3 - Diffusion:
 * Latest Trends in Computer Vision Learning Outcomes Gain an overview of computer vision and its industry applications. 
 
 ### Module 9: Speech Recognition 
-Latest Industry Use Cases and Applications of Speech Recognition • Case Studies in Speech Recognition • Latest Trends in Speech Recognition Learning Outcomes • Gain fundamental understanding of speech recognition. • Acquire the knowledge about applications and latest trends of speech recognitions along with the challenges involved. 
+* Latest Industry Use Cases and Applications of Speech Recognition 
+* Case Studies in Speech Recognition 
+* Latest Trends in Speech Recognition Learning Outcomes 
+* Gain fundamental understanding of speech recognition. 
+* Acquire the knowledge about applications and latest trends of speech recognitions along with the challenges involved. 
 
 ### Module 10: Natural Language Processing (NLP) 
 * Latest Industry Use Cases and Applications of NLP 
