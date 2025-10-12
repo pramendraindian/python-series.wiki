@@ -62,3 +62,24 @@
 
 ### Module 6: Neural Networks 
 * Neurons, Perceptron Convergence Theorem, Relation between the Perceptron and Bayes' Classifier, Batch Perceptron Algorithm, Adaptive Filtering Algorithm, Least Mean Square (LMS) Algorithm, Multilayer Perceptron, Feedforward Operation, Batch and On-line Learning, Activation Function, Backpropagation Algorithm, Rate of Learning, Stopping Criteria, XOR Problem, Loss Function, Bias and Variance, Regularisation, Cross-Validation, and Early Stopping Criteria
+
+Demonstration of All Machine Learning Algorithms for Classification and Regression Applications Learning Outcomes
+Delve into the theory and design of Artificial Neural Networks (ANNs) for classification and regression tasks, mastering essential concepts like backpropagation and stochastic gradient descent for training ANNs. 
+Gain the necessary practical skills to implement all the algorithms using Python libraries like NumPy, pandas, scikit-learn, and Keras. 
+
+### Module 7: Fundamentals of Deep Learning, Architectures and                    Recent Advances Basics of Deep Learning 
+
+* Importance of Deep Learning Learning from Large Datasets 
+* Types of Data and Architectures 
+* End-to-end Model Design for Feature Learning and Decision-making Convolutional Neural Network (CNN) 
+* Architecture Design  
+* Training Methodology of CNN 
+* Use Cases  
+* State-of-the-art CNN Models 
+* Python Demo on Object Detection/Image Classification Recurrent Neural Network (RNN) and Long-Short Term Memory (LSTM)
+* Modelling of Time-series Data 
+* Architecture Design of RNN  
+* Training Methodology of RNN 
+* Architectures of LSTM and Advantages over RNN  
+* Use Cases  
+* Python Demo on Machine Translation and Stock Prediction
