@@ -185,5 +185,8 @@ Subtopic 3 - Diffusion:
 
 ### Module 11: Masterclasses on Gen AI 
 * Masterclasses on ChatGPT Learning Outcomes 
-* Gain hands-on expertise in ChatGPT ### Module 12: Capstone Project 
+* Gain hands-on expertise in ChatGPT 
+
+### Module 12: Capstone Project 
+
 * Bring Your Own Project (BYOP)
