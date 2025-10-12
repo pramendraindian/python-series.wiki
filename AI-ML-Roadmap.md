@@ -4,7 +4,10 @@
 
 * Functional Programming in Python 
 
-* Data Structures, Loops, and Control Structures Learning Outcomes Covers essential Python programming concepts, including basic syntax and data types, control sequences like loops and conditional statements, and writing functions and classes. 
+* Data Structures, Loops, and Control Structures 
+
+# Learning Outcomes 
+Covers essential Python programming concepts, including basic syntax and data types, control sequences like loops and conditional statements, and writing functions and classes. 
 
 ### # Module 2: Data Processing for Machine Learning 
 
