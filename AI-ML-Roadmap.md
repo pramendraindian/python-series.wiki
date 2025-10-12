@@ -83,3 +83,5 @@
 * Architectures of LSTM and Advantages over RNN  
 * Use Cases  
 * Python Demo on Machine Translation and Stock Prediction
+
+Autoencoder (AE) • Deep Learning for Unsupervised Learning • Architecture Design of AE • Convolutional AE • Training with Unlabelled Data • Use Cases • Python Demo in Denoising and Dimensionality Reduction Generative Modelling Subtopic 1 - Variational Autoencoder (VAE): • Fundamentals of Generative Modelling • Architecture of VAE • Estimating Data Distribution • Training Methodology of VAE • Use Cases • Python Demo for Image Generation Subtopic 2 - Generative Adversarial Network (GAN) • Generative Modelling as a Game-theoretic Approach • Architecture Design of GAN • Training Methodology of GAN • Use Cases • Python Demo on Image Generation and Style Transfer Subtopic 3 - Diffusion: • Generative Modelling Through Denoising • Architecture Design of Diffusion Models • Training of Diffusion Models • Python Demo on High-quality Image Generation Attention and Transformer:
