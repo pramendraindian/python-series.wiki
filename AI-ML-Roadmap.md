@@ -23,3 +23,12 @@
 * Optimisation: Constrained and Unconstrained Optimisation, Maxima and Minima, Convex and Non-Convex, Gradient and Hessian, Positive Definite and Semi-Definite, Second Derivative Test, Steepest Descent, Adam, AdaGrad, RMSProp, and KKT 
 
 * Probability Theory: Discrete and Continuous Random Variables, Conditional Probability, Joint Probability Distribution, Multivariate, MAP Criterion, and ML Criterion 
+
+# Learning Outcomes 
+* Gaining an understanding of the mathematical fundamentals crucial for machine and deep learning success, like linear algebra, probability theory, and optimisation methods.
+* In linear algebra, master essential operations involving vectors and matrices and the understanding of eigenvalues and eigenvectors. 
+* Probability theory will provide concepts on probability distributions and Bayes' theorem, which is crucial to understanding the probabilistic nature of machine learning algorithms.
+* Furthermore, it delves into optimisation techniques, including gradient descent and convex optimisation, empowering to optimise models and algorithms effectively. 
+
+### Module 4: Artificial Intelligence Terminologies and Data Analysis 
+• Differences between Artificial Intelligence, Machine Learning, and Deep Learning • Differences between Statistical Approach, Shallow Learning, and Deep Learning • Data Types and their Properties • Attribute Types • General Characteristics of Datasets • Data Measurement Criteria: Precision, Bias, and Accuracy • Data Pre-processing Techniques • Distance-based Dissimilarities Between Datasets Learning Outcomes • Understand and differentiate between key concepts like AI, Machine Learning, and Deep Learning. • Gain a strong foundation in data properties, types, and characteristics of datasets. • Evaluate data quality using metrics like precision, bias, and accuracy, and explore pre-processing techniques for data preparation.
