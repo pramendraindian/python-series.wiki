@@ -84,4 +84,55 @@
 * Use Cases  
 * Python Demo on Machine Translation and Stock Prediction
 
-Autoencoder (AE) • Deep Learning for Unsupervised Learning • Architecture Design of AE • Convolutional AE • Training with Unlabelled Data • Use Cases • Python Demo in Denoising and Dimensionality Reduction Generative Modelling Subtopic 1 - Variational Autoencoder (VAE): • Fundamentals of Generative Modelling • Architecture of VAE • Estimating Data Distribution • Training Methodology of VAE • Use Cases • Python Demo for Image Generation Subtopic 2 - Generative Adversarial Network (GAN) • Generative Modelling as a Game-theoretic Approach • Architecture Design of GAN • Training Methodology of GAN • Use Cases • Python Demo on Image Generation and Style Transfer Subtopic 3 - Diffusion: • Generative Modelling Through Denoising • Architecture Design of Diffusion Models • Training of Diffusion Models • Python Demo on High-quality Image Generation Attention and Transformer:
+* Autoencoder (AE) 
+* Deep Learning for Unsupervised Learning 
+* Architecture Design of AE 
+* Convolutional AE 
+* Training with Unlabelled Data 
+* Use Cases 
+
+* Python Demo in Denoising and Dimensionality Reduction Generative 
+* Modelling Subtopic 1 - Variational Autoencoder (VAE): 
+* Fundamentals of Generative Modelling Architecture of VAE 
+* Estimating Data Distribution 
+* Training Methodology of VAE 
+* Use Cases 
+
+* Python Demo for Image Generation Subtopic 2 - Generative Adversarial Network (GAN) 
+* Generative Modelling as a Game-theoretic Approach 
+* Architecture Design of GAN 
+* Training Methodology of GAN 
+* Use Cases 
+
+* Python Demo on Image Generation and Style Transfer Subtopic 3 - Diffusion: 
+* Generative Modelling Through Denoising 
+* Architecture Design of Diffusion Models 
+* Training of Diffusion Models 
+
+* Python Demo on High-quality Image Generation Attention and Transformer:
+
+* Attention Mechanism 
+* Advantages of Attention 
+* Architecture Design of Transformers
+* Training of Transformer 
+
+* Python Demo on Language Translation Using Transformer
+* Programme Curriculum Special Topics Transfer Learning 
+* Leverage Knowledge from One Task to Improve Performance on Another Task 
+* Pre-training on Large Datasets 
+* Fine-tuning DL Models on Small Dataset 
+* Use Cases 
+* Python Demo on Transfer Learning in Computer Vision Knowledge Distillation 
+* Optimisation of DL Models 
+* Transfer Knowledge from a Complex Teacher Model to a Simpler Student Model 
+* Training Methodology for Distillation 
+* Use Cases 
+* Python Demo on Knowledge Distillation in Computer Vision and Natural Language Processing
+
+# Learning Outcomes 
+* Understand the advantages of deep learning. 
+* Gain in-depth knowledge of deep architectures such as CNNs, RNNs, LSTMs, GRUs, Attention mechanisms, Transformers, and Autoencoders. 
+* Theoretical and practical understanding of the architectures, along with insights into design choices for better model development. 
+* Learn essential model training concepts like regularisation, dropout, data augmentation, batch normalisation, and hyperparameter tuning are explored for effective optimisation. 
+* Understand popular generative methods for AI applications such as VAEs, GANs, and Diffusion models are discussed alongside advanced topics like transfer learning, knowledge distillation, network pruning, and quantisation. 
+* Hands-on demos using TensorFlow and PyTorch on images, text, time series, language data, etc., are included for all architectures, equipping with practical skills to excel in the field of deep learning.
