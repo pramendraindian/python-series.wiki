@@ -182,3 +182,8 @@ Subtopic 3 - Diffusion:
 # Learning Outcomes 
 * Get introduced to the concept of NLP. 
 * Learn about the industry applications and common tasks of NLP
+
+### Module 11: Masterclasses on Gen AI 
+* Masterclasses on ChatGPT Learning Outcomes 
+* Gain hands-on expertise in ChatGPT ### Module 12: Capstone Project 
+* Bring Your Own Project (BYOP)
