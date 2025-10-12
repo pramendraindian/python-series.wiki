@@ -8,13 +8,13 @@
 
 ### # Module 2: Data Processing for Machine Learning 
 
-* • Numerical Computations and Linear Algebra Using NumPy 
+* Numerical Computations and Linear Algebra Using NumPy 
 
-* • Data Pre-processing Using Pandas 
+* Data Pre-processing Using Pandas 
 
-* • Data Visualisation Using Matplotlib 
+* Data Visualisation Using Matplotlib 
 
-* • Introduction to Scikit-learn Learning Outcomes Learn about file handling with python, plotting and visualization with Matplotlib, arrays, and matrices with NumPy, scientific computing with Numpy and, data handling with pandas.                                     
+* Introduction to Scikit-learn Learning Outcomes Learn about file handling with python, plotting and visualization with Matplotlib, arrays, and matrices with NumPy, scientific computing with Numpy and, data handling with pandas.                                     
 
 Module 3: Mathematical Foundations for Machine Learning 
 
