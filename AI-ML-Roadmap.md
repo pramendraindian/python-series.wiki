@@ -160,3 +160,21 @@ Subtopic 3 - Diffusion:
 * Learn essential model training concepts like regularisation, dropout, data augmentation, batch normalisation, and hyperparameter tuning are explored for effective optimisation. 
 * Understand popular generative methods for AI applications such as VAEs, GANs, and Diffusion models are discussed alongside advanced topics like transfer learning, knowledge distillation, network pruning, and quantisation. 
 * Hands-on demos using TensorFlow and PyTorch on images, text, time series, language data, etc., are included for all architectures, equipping with practical skills to excel in the field of deep learning.
+
+### Module 8: Computer Vision
+
+* Industry Use Cases and Applications of Computer Vision 
+* Case Studies in Computer Vision 
+* Latest Trends in Computer Vision Learning Outcomes Gain an overview of computer vision and its industry applications. 
+
+### Module 9: Speech Recognition 
+Latest Industry Use Cases and Applications of Speech Recognition • Case Studies in Speech Recognition • Latest Trends in Speech Recognition Learning Outcomes • Gain fundamental understanding of speech recognition. • Acquire the knowledge about applications and latest trends of speech recognitions along with the challenges involved. 
+
+### Module 10: Natural Language Processing (NLP) 
+* Latest Industry Use Cases and Applications of NLP 
+* Case Studies in NLP 
+* Latest Trends in NLP 
+
+# Learning Outcomes 
+* Get introduced to the concept of NLP. 
+* Learn about the industry applications and common tasks of NLP
