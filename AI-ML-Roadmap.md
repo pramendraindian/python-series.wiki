@@ -42,3 +42,23 @@
 * Understand and differentiate between key concepts like AI, Machine Learning, and Deep Learning. 
 * Gain a strong foundation in data properties, types, and characteristics of datasets.
 * Evaluate data quality using metrics like precision, bias, and accuracy, and explore pre-processing techniques for data preparation.
+
+### Module 5: Fundamentals of Machine Learning and Algorithms 
+* Machine Learning Problems: Classification, Regression, Interpolation, and Density Estimation 
+* Linear Regression Model, Classification Model, and Classification Evaluation 
+* Learning Algorithms: Supervised and Unsupervised 
+* Bayesian Decision Theory: Bayesian Classifier, Discriminant Functions, and Minimum Error Rate Classification 
+* Naïve Bayes Classifier 
+* Logistic Regression Model and Parameter Estimation (Maximum-Likelihood) 
+* Dimensionality Reduction Technique: Principal Component Analysis (PCA)
+* Non-parametric Techniques: K-Nearest Neighbour (KNN) and Density Estimation 
+* K-means Clustering 
+* Decision Tree (Entropy, Gini Impurity Index) 
+* Support Vector Machine (SVM) 
+* Random Forest, Ensemble Learning, Bagging, and Boosting Learning Outcomes 
+* Gain proficiency in data analysis and visualisation techniques essential for extracting insights from datasets. 
+* Dive into various machine learning algorithms, including supervised, unsupervised, and reinforcement learning and tasks such as classification and regression. 
+* Understand the theoretical background of supervised methods like Linear and Logistic regression, SVM, decision trees and unsupervised methods, including clustering, KNN, and dimensionality reduction techniques (PCA). 
+
+### Module 6: Neural Networks 
+* Neurons, Perceptron Convergence Theorem, Relation between the Perceptron and Bayes' Classifier, Batch Perceptron Algorithm, Adaptive Filtering Algorithm, Least Mean Square (LMS) Algorithm, Multilayer Perceptron, Feedforward Operation, Batch and On-line Learning, Activation Function, Backpropagation Algorithm, Rate of Learning, Stopping Criteria, XOR Problem, Loss Function, Bias and Variance, Regularisation, Cross-Validation, and Early Stopping Criteria
