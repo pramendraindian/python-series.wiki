@@ -190,3 +190,17 @@ Subtopic 3 - Diffusion:
 ### Module 12: Capstone Project 
 
 * Bring Your Own Project (BYOP)
+
+* MNIST digit recognition using DNN, CNN, and SVM. 
+* Classification of real news and fake news using decision trees. 
+* Prediction of the iris flower species using Naive Bayes classification. 
+* Classify photos of dogs and cats using Deep Convolutional Neural Network.  
+* To build a movie recommender model using K-means clustering. 
+* Identification of IoT devices using experimental radio spectrum dataset and 
+* German Traffic Sign Recognition Benchmark: Develop a Feed Forward Neural Network and then a Convolutional Neural Network to classify between the different road signs in the dataset provided. Test it using images from the internet to validate the functioning of your model.  
+* CIFAR-10 Object Recognition: Develop a Convolutional Neural Network to classify between the different classes of the datasets given below. Test it using images from the internet. 
+* Sentiment analysis using Naive Bayes Classifier. 
+* Application of deep learning in medical diagnosis using health data. 
+* Credit card fraud detection using Random Forest Classifier. 
+* Music recommendation system using K-NN Algorithm. 
+* Image compression using K-means Clustering.
