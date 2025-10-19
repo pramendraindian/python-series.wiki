@@ -1,3 +1,5 @@
 https://app.fireflies.ai/live/01K7S3XW8BFRQTNNJPFG7F8H0Z?ref=guestMode
 <img width="1432" height="753" alt="image" src="https://github.com/user-attachments/assets/6881bd34-cb72-4d98-a217-af7186c8b1e8" />
+<img width="1222" height="440" alt="image" src="https://github.com/user-attachments/assets/b42583c8-d111-4467-91ea-8e8de653aaea" />
+
 
