@@ -218,3 +218,4 @@ The network learns patterns automatically.
 It can predict outcomes for new, unseen data.
 
 
+<img width="1536" height="1024" alt="file_00000000a2c46206ba6a3a417e32ec57" src="https://github.com/user-attachments/assets/5e3173d5-00e9-4061-ba00-c96f87a36529" />
