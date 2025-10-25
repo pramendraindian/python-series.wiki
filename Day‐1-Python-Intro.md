@@ -10,7 +10,7 @@
 * int
 * float
 * string
-* boolean
+* bool
 
 <img width="696" height="207" alt="image" src="https://github.com/user-attachments/assets/066f42d1-7278-495b-98d3-c3310fe67b83" />
 
