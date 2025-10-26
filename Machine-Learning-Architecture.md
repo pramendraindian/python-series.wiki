@@ -1,5 +1,9 @@
 
 ![Screenshot_20251026_134128_LinkedIn](https://github.com/user-attachments/assets/8fd3391c-9ee3-4e30-b8f6-ce6f2f522f68)
+
+![Screenshot_20251026_144711_LinkedIn](https://github.com/user-attachments/assets/23b84274-f434-4d1c-9291-e3155f9abf64)
+
+
 Machine Learning Architecture — including layers, components, and flow from raw data to deployment.
 
 
