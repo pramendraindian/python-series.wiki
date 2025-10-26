@@ -9,3 +9,5 @@ Standardization, normalization, and feature selectior all rely on statistical te
 5. Evaluate model performance Confidence intervals, hypothesis testing, and resampling techniques quantify uncertainty
 Without statistics, you`re just guessing With it, you're making progress.
 A trained model isn't enough you need to know why it works (or why it doesn't)
+
+<img width="579" height="579" alt="image" src="https://github.com/user-attachments/assets/833fd1cb-8696-4e67-b77a-4aade2e939d0" />
