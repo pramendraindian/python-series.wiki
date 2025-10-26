@@ -1,4 +1,6 @@
 
+![Screenshot_20251026_145740_LinkedIn](https://github.com/user-attachments/assets/e34fb6cb-908d-42d0-8a27-e2ab519fc77c)
+
 ML isn't just about running models If you don't know the basics of statistics you'll struggle to:
 1. Understand your data
 Summary statistics help you spot trends, anomalies and biases before training a model
