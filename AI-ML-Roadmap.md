@@ -1,5 +1,9 @@
 
 ![IMG-20251026-WA0001](https://github.com/user-attachments/assets/db541a49-478f-43f1-aa27-8c2e17a4373f)
+
+
+![IMG-20251026-WA0000](https://github.com/user-attachments/assets/977b022e-9530-4896-98b0-e2a8a627172c)
+
 ### Module 1: Fundamentals of Python for Machine Learning 
 
 * Foundations of Python Programming
