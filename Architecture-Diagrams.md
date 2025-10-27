@@ -1,4 +1,6 @@
 
+![Screenshot_20251027_091801_LinkedIn](https://github.com/user-attachments/assets/51bf9144-d8fe-46e5-827f-189bfddcf7fc)
+
 ![Screenshot_20251026_134128_LinkedIn](https://github.com/user-attachments/assets/8fd3391c-9ee3-4e30-b8f6-ce6f2f522f68)
 
 ![Screenshot_20251027_083414_LinkedIn](https://github.com/user-attachments/assets/29bac34a-4039-4b90-b40d-09224f47013b)
