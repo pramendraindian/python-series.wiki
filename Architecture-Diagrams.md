@@ -1,6 +1,9 @@
 
 ![Screenshot_20251026_134128_LinkedIn](https://github.com/user-attachments/assets/8fd3391c-9ee3-4e30-b8f6-ce6f2f522f68)
 
+![Screenshot_20251027_083414_LinkedIn](https://github.com/user-attachments/assets/29bac34a-4039-4b90-b40d-09224f47013b)
+
+
 ![Screenshot_20251026_144711_LinkedIn](https://github.com/user-attachments/assets/23b84274-f434-4d1c-9291-e3155f9abf64)
 
 ![Screenshot_20251026_151801_LinkedIn](https://github.com/user-attachments/assets/077e465b-4e7e-422b-905d-32b0d5c55d4d)
@@ -177,4 +180,7 @@ Model Training & Validation
 Model Deployment (API/Service)
      ↓
 Monitoring & Continuous Feedback (MLOps)
+![Screenshot_20251027_083659_LinkedIn](https://github.com/user-attachments/assets/d9c1a99a-3943-48ca-bd6f-3019d8b71c05)
+![Screenshot_20251027_083958_LinkedIn](https://github.com/user-attachments/assets/e39d9318-88bb-42cd-9d17-99baee9208a5)
+![Screenshot_20251027_084342_LinkedIn](https://github.com/user-attachments/assets/b0afb980-efaf-4dec-829c-2200cd2e8f7d)
 
