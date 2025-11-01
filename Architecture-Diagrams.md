@@ -11,6 +11,7 @@
 ![Screenshot_20251026_151801_LinkedIn](https://github.com/user-attachments/assets/077e465b-4e7e-422b-905d-32b0d5c55d4d)
 
 
+![Screenshot_20251101_092314_LinkedIn](https://github.com/user-attachments/assets/6f642af6-0010-478e-ace6-5593920061bf)
 
 
 
