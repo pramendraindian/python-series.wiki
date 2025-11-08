@@ -34,6 +34,7 @@ https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
 
 <img width="1049" height="202" alt="image" src="https://github.com/user-attachments/assets/e64493b4-6011-4297-85ab-bafd6ba1111b" />
 
+<img width="956" height="635" alt="image" src="https://github.com/user-attachments/assets/e49c85e2-cc04-4b34-bd58-19fe58ba0c47" />
 
 __MACOSX
 
