@@ -32,6 +32,8 @@ https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
     [MLDL_07_EDA_01_Cricket_ODI_Final_CaseStudy.ipynb](https://github.com/user-attachments/files/23428634/MLDL_07_EDA_01_Cricket_ODI_Final_CaseStudy.ipynb)
 <img width="1023" height="533" alt="image" src="https://github.com/user-attachments/assets/a83324ff-9675-4184-b60c-b723e91ba11c" />
 
+<img width="1049" height="202" alt="image" src="https://github.com/user-attachments/assets/e64493b4-6011-4297-85ab-bafd6ba1111b" />
+
 
 __MACOSX
 
