@@ -30,6 +30,12 @@ https://pandas.pydata.org/docs/user_guide/io.html#sql-queries
 
 https://www.kaggle.com/datasets/zhijinzhai/loandata
 
+Extra read Links
+1.	Pandas Documentation : https://pandas.pydata.org/docs/user_guide/index.html
+2.	Numpy Documentation:[ https://numpy.org/doc/stable/user/index.html](https://numpy.org/doc/stable/user/index.html)
+3.	Numpy practice notebooks: https://github.com/rougier/numpy-100
+4.	Pandas practrice notebooks :[ https://github.com/guipsamora/pandas_exercises]
+
     [ClasNotebook_Session_3_ODI.ipynb](https://github.com/user-attachments/files/23428632/ClasNotebook_Session_3_ODI.ipynb)
 
     [ClassNotebook_Session_01_EDA_Wrangling.ipynb](https://github.com/user-attachments/files/23428633/ClassNotebook_Session_01_EDA_Wrangling.ipynb)
