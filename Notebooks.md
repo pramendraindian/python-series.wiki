@@ -23,7 +23,12 @@ https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
 ***
 ### Module 2 : Data Processing for Machine Learning
 * Day 4 
+
 https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
+
+https://pandas.pydata.org/docs/user_guide/io.html#sql-queries
+
+https://www.kaggle.com/datasets/zhijinzhai/loandata
 
     [ClasNotebook_Session_3_ODI.ipynb](https://github.com/user-attachments/files/23428632/ClasNotebook_Session_3_ODI.ipynb)
 
