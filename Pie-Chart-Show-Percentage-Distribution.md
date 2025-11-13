@@ -11,16 +11,16 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Step 1: Read data from CSV file
-# (Assume the CSV has columns: Category, Value)
-# Example: data.csv
-# Category,Value
-# A,10
-# A,20
-# B,5
-# B,15
-# C,30
-# D,10
+Step 1: Read data from CSV file
+(Assume the CSV has columns: Category, Value)
+ Example: data.csv
+Category,Value
+A,10
+A,20
+B,5
+B,15
+C,30
+D,10
 
 df = pd.read_csv('data.csv')
 
