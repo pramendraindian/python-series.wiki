@@ -3,7 +3,8 @@ https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
 https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
 https://drive.google.com/drive/folders/1ZmA3hVVciA-dFkXP6SWVrP9JenqZ_22P
 https://raw.githubusercontent.com/pandas-dev/pandas/master/doc/data/air_quality_no2.csv
-
+https://raw.githubusercontent.com/pandas-dev/pandas/master/doc/data/air_quality_no2.csv
+https://matplotlib.org/stable/gallery/mplot3d/index.html
 
 ### Module 1 : Fundamentals of Python for Machine Learning
 * Day1 
