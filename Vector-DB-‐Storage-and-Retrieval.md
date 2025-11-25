@@ -123,3 +123,9 @@ GET /search?q=What is a vector database?
     "metadatas": [[{"source": "doc.txt", "chunk_id": 0}]]
   }
 }
+
+![Screenshot_20251125_081403_ChatGPT](https://github.com/user-attachments/assets/4eb46872-f0ac-46f4-b2f5-d403191189a4)
+![Screenshot_20251125_081436_ChatGPT](https://github.com/user-attachments/assets/ac3d0890-7668-45d3-a2b0-d4e30ed3941d)
+![Screenshot_20251125_081452_ChatGPT](https://github.com/user-attachments/assets/3477ce50-ec80-4909-8a22-bc440489c036)
+![Screenshot_20251125_081514_ChatGPT](https://github.com/user-attachments/assets/01069b3b-c5f1-4d43-87b7-dae002470166)
+![Screenshot_20251125_081533_ChatGPT](https://github.com/user-attachments/assets/02bfc264-661f-473d-9d62-b1fffc5647ef)
