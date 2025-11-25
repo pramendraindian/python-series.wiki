@@ -24,9 +24,7 @@ from chromadb.config import Settings
 from openai import OpenAI
 import tiktoken
 
-# ----------------------------
-# Initialize Clients
-# ----------------------------
+
 openai_client = OpenAI(api_key="YOUR_OPENAI_API_KEY")
 chroma_client = Client(Settings(chroma_db_impl="duckdb+parquet", 
                                 persist_directory="vector_db"))
@@ -34,9 +32,7 @@ chroma_client = Client(Settings(chroma_db_impl="duckdb+parquet",
 collection = chroma_client.get_or_create_collection("documents")
 
 app = FastAPI()
-# ----------------------------
-# Helper Functions
-# ----------------------------
+
 def chunk_text(text, max_tokens=300):
     tokenizer = tiktoken.get_encoding("cl100k_base")
     tokens = tokenizer.encode(text)
@@ -57,9 +53,7 @@ def embed(text: str):
     return response.data[0].embedding
 
 
-# ----------------------------
-# Upload & Store in VectorDB
-# ----------------------------
+
 @app.post("/upload")
 async def upload_document(file: UploadFile = File(...)):
     text = (await file.read()).decode("utf-8")
@@ -85,9 +79,7 @@ async def upload_document(file: UploadFile = File(...)):
     return {"message": "File stored successfully", "chunks": len(chunks)}
 
 
-# ----------------------------
-# Query the Vector DB
-# ----------------------------
+
 @app.get("/search")
 async def search(q: str):
     query_vec = embed(q)
@@ -103,9 +95,7 @@ async def search(q: str):
     }
 
 
-# ----------------------------
-# Root Endpoint
-# ----------------------------
+
 @app.get("/")
 def root():
     return {"message": "Vector DB FastAPI is running!"}
