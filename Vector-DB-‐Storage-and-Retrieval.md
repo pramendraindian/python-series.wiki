@@ -1,3 +1,5 @@
+Git Hub Repository for Cromadb Vector DB
+https://github.com/johnnycode8/chromadb_quickstart
 
 ![Screenshot_20251125_082104_Gallery](https://github.com/user-attachments/assets/dc0e71e7-a35c-40ce-b3cf-b6eaeec2396d)
 
